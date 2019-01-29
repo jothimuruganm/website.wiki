@@ -1,1 +1,1 @@
-Kubernetes - A Container Orchestration System 
+Kubernetes - Container Orchestration System 
